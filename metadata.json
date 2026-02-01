@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Weduplas: Edukasi Sampah Plastik Bandung",
+  "description": "Weduplas (Waste Education Plastic) adalah platform interaktif untuk warga Kota Bandung guna mempelajari, memantau, dan mengelola sampah plastik melalui data dan AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
